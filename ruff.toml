@@ -38,7 +38,7 @@ ignore = [
     'start-process-with-partial-path',
     'subprocess-without-shell-equals-true',
     'suspicious-subprocess-import',
-    'too-many-arguments',
+    'too-many-parameters',
     'too-many-branches',
     'too-many-locals',
     'too-many-return-statements',
