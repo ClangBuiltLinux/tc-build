@@ -99,7 +99,7 @@ class KernelBuilder(Builder):
             # try: ... finally: ... statement to ensure that this file is
             # always cleaned up.
             # pylint: disable-next=consider-using-with
-            kconfig_allconfig = NamedTemporaryFile(dir=self.folders.build)  # ruff:ignore[open-file-with-context-handler]
+            kconfig_allconfig = NamedTemporaryFile(dir=self.folders.build)  # ruff:ignore[open-file-without-context-manager]
 
             configs_to_disable = ['DRM_WERROR', 'WERROR']
             kconfig_allconfig_text = ''.join(
