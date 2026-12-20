@@ -36,7 +36,7 @@ except ImportError:
 GOOD_REVISION = '71122e716c7f507cb98df69961dbce21a187aa91'
 
 # The version of the Linux kernel that the script downloads if necessary
-DEFAULT_KERNEL_FOR_PGO = (7, 3, 0)
+DEFAULT_KERNEL_FOR_PGO = (7, 4, 0)
 
 parser = ArgumentParser(formatter_class=RawTextHelpFormatter)
 clone_options = parser.add_mutually_exclusive_group()
